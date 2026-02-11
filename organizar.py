@@ -12,7 +12,8 @@ categorias = {
     "Documentos": [".pdf", ".docx", ".txt", ".xlsx"],
     "Imágenes": [".jpg", ".jpeg", ".png", ".gif"],
     "Videos": [".mp4", ".avi", ".mkv"],
-    "Música": [".mp3", ".wav", ".flac"]
+    "Música": [".mp3", ".wav", ".flac"],
+    "Programacion": [".py", ".js", ".html", ".css", ".java", ".php", ""],
 }
 categoria_por_defecto = "Otros"
 historial_nombre = ".organizador_historial.json"
